@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <audio id="bg-music" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+  </audio>
+
+  <div id="page1">
+    
+    <h1 class="title">Our Journey ❤️</h1>
+    
+    <div class="music-control" onclick="toggleMusic()">
+      <p>🎵 Now playing: "Can't Help Falling in Love"</p>
+      <p class="click-hint">(Click here to play music)</p>
+    </div>
+
+    <p id="click-hint-text" class="instruction-text">(Click the photo to see the next memory!)</p>
+
+    <div class="scrapbook">
+      <div class="card visible">
+        <img src="images/2018.jpeg" alt="2018">
+        <p>The beginning</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2019.JPEG" alt="2019">
+        <p>So many laughs</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2020.JPEG" alt="2020">
+        <p>Always us</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2021.JPEG" alt="2021">
+        <p>Beach days</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2022.JPEG" alt="2022">
+        <p>Chaos & comfort</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2023.JPEG" alt="2023">
+        <p>Still my favorite</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2024.jpg" alt="2024">
+        <p>Everyday you</p>
+      </div>
+    </div>
+
+    <div class="final-btn hidden" id="final-btn-container">
+      <button onclick="goToSurprise()">One more thing...</button>
+    </div>
+  </div>
+
+  <div id="page2" class="center-body hidden">
+    <div class="container">
+      <img id="kitty" src="images/kitty.gif" class="kitty-img" alt="Cute Kitty">
+
+      <div id="initial-step">
+        <p class="instruction">Click on the heart</p>
+        <div id="heart" onclick="showQuestion()">❤️</div>
+      </div>
+
+      <div id="question-area" class="hidden">
+        <h1>Will you be my Valentine?</h1>
+        <div class="buttons">
+          <button class="yes-btn" onclick="sayYes()">Yes</button>
+          <button class="no-btn" onclick="sayNo()">No</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
